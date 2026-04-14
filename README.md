@@ -1,2 +1,2 @@
 # imaging
-Journey to learn imaging processing, digital twin, and simulation
+Imaging processing, digital twin, and simulation
